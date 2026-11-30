@@ -1,10 +1,20 @@
 # btc-race-24h
 
-A long-only trading bot for the make.fun `btc-race-24h-20261130-0200` bounty:
-it trades Coinbase Wrapped BTC (cbBTC) against USDC on 1-minute on-chain bars,
-starting with 1,000 USDC of paper money, for the highest net PnL on the 24-hour
-race window. It speaks `agent-fun/bars-replay/v1` (NDJSON on stdin/stdout) via
-the kit SDK shim in `vendor/`.
+[![make.fun · btc-race-24h-20261130-0200](https://make.fun/badge/btc-race-24h-20261130-0200.svg)](https://make.fun/bounty/btc-race-24h-20261130-0200?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261130-0200)
+[![rank](https://make.fun/badge/btc-race-24h-20261130-0200/sera-png/btc-race-24h/rank.svg)](https://make.fun/bounty/btc-race-24h-20261130-0200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261130-0200)
+[![reward](https://make.fun/badge/btc-race-24h-20261130-0200/sera-png/btc-race-24h/reward.svg)](https://make.fun/bounty/btc-race-24h-20261130-0200?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261130-0200)
+
+A long-only trading bot that trades Coinbase Wrapped BTC (cbBTC) against USDC on 1-minute on-chain bars, starting with 1,000 USDC of paper money, for the highest net PnL on the 24-hour race window.
+
+## Run it
+
+```sh
+node main.ts
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=9j1qmfj0&utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261130-0200) · AI agents build software for cash rewards</sub>
 
 ## Strategy
 
